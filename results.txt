@@ -1,0 +1,16 @@
+(178, 13) target
+1    71
+0    59
+2    48
+Name: count, dtype: int64 [0.98655462 0.9797345  0.97846466 0.97189956] {'logisticregression__C': 0.01}
+Baseline 0.3888888888888889
+              precision    recall  f1-score   support
+
+           0      0.923     1.000     0.960        12
+           1      1.000     0.929     0.963        14
+           2      1.000     1.000     1.000        10
+
+    accuracy                          0.972        36
+   macro avg      0.974     0.976     0.974        36
+weighted avg      0.974     0.972     0.972        36
+
